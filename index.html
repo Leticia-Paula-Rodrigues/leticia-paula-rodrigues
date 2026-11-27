@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Currículo | Portfólio Profissional</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f6fa;
+    color: #263247;
+    line-height: 1.6;
+}
+
+header {
+    background: #101827;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #64a5ff;
+}
+
+.hero {
+    background: linear-gradient(135deg, #101827, #243d60);
+    color: white;
+    padding: 90px 8%;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #d1d9e6;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #3285e8;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #1765c1;
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #15243b;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #1c4d83;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background: #e4efff;
+    color: #205da2;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.certificates {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.certificate {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.certificate h3 {
+    margin-bottom: 8px;
+}
+
+.certificate a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2675d1;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.certificate a:hover {
+    text-decoration: underline;
+}
+
+.contact a {
+    color: #2675d1;
+    text-decoration: none;
+}
+
+footer {
+    background: #101827;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MEU PORTFÓLIO</div>
+
+    <nav>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#certificados">Certificados</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<!-- APRESENTAÇÃO -->
+<div class="hero">
+    <h1>Olá, eu sou SEU NOME</h1>
+
+    <p>
+        Profissional dedicado, comprometido com resultados,
+        desenvolvimento contínuo e novos desafios profissionais.
+    </p>
+
+    <a href="curriculo.pdf" class="btn" download>
+        Baixar meu currículo
+    </a>
+</div>
+
+<!-- SOBRE MIM -->
+<section id="sobre">
+    <h2 class="section-title">Sobre mim</h2>
+
+    <div class="card">
+        <p>
+            Escreva aqui sua apresentação profissional.
+            Fale sobre sua trajetória, seus objetivos,
+            experiências e principais características.
+        </p>
+    </div>
+</section>
+
+<!-- EXPERIÊNCIA -->
+<section id="experiencia">
+    <h2 class="section-title">Experiência profissional</h2>
+
+    <div class="card">
+        <h3>Nome da empresa</h3>
+        <p><strong>Cargo:</strong> Seu cargo</p>
+        <p><strong>Período:</strong> 2023 - Atual</p>
+        <p>
+            Descreva suas responsabilidades,
+            atividades desenvolvidas e resultados alcançados.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Empresa anterior</h3>
+        <p><strong>Cargo:</strong> Cargo anterior</p>
+        <p><strong>Período:</strong> 2021 - 2023</p>
+        <p>
+            Descreva brevemente suas atividades profissionais.
+        </p>
+    </div>
+</section>
+
+<!-- FORMAÇÃO -->
+<section id="formacao">
+    <h2 class="section-title">Formação acadêmica</h2>
+
+    <div class="card">
+        <h3>Nome do curso</h3>
+        <p>Instituição de ensino</p>
+        <p>Conclusão: 2025</p>
+    </div>
+</section>
+
+<!-- HABILIDADES -->
+<section id="habilidades">
+    <h2 class="section-title">Habilidades e competências</h2>
+
+    <div class="skills">
+        <span class="skill">Comunicação</span>
+        <span class="skill">Trabalho em equipe</span>
+        <span class="skill">Organização</span>
+        <span class="skill">Liderança</span>
+        <span class="skill">Resolução de problemas</span>
+        <span class="skill">Conhecimento técnico</span>
+    </div>
+</section>
+
+<!-- CERTIFICADOS -->
+<section id="certificados">
+    <h2 class="section-title">Meus certificados</h2>
+
+    <div class="certificates">
+
+        <div class="certificate">
+            <h3>Certificado 01</h3>
+            <p>Nome do curso ou treinamento.</p>
+            <a href="certificados/certificado01.pdf"
+               target="_blank" rel="noopener">
+                Visualizar certificado →
+            </a>
+        </div>
+
+        <div class="certificate">
+            <h3>Certificado 02</h3>
+            <p>Nome do curso ou treinamento.</p>
+            <a href="certificados/certificado02.pdf"
+               target="_blank" rel="noopener">
+                Visualizar certificado →
+            </a>
+        </div>
+
+        <div class="certificate">
+            <h3>Certificado 03</h3>
+            <p>Nome do curso ou treinamento.</p>
+            <a href="certificados/certificado03.pdf"
+               target="_blank" rel="noopener">
+                Visualizar certificado →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+    <h2 class="section-title">Contato</h2>
+
+    <div class="card contact">
+        <p><strong>E-mail:</strong>
+            <a href="mailto:seuemail@email.com">
+                seuemail@email.com
+            </a>
+        </p>
+
+        <p><strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/"
+               target="_blank" rel="noopener">
+                Meu perfil profissional
+            </a>
+        </p>
+
+        <p><strong>Telefone:</strong> (00) 00000-0000</p>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="ano"></span> - SEU NOME</p>
+    <p>Portfólio profissional | Todos os direitos reservados</p>
+</footer>
+
+<script>
+document.getElementById("ano").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
